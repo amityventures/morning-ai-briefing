@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Sat, 28 Nov 2026 10:10:00 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 10:10:32 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Sunday, November 29, 2026</title>
+      <description>Alex and Jordan on the machine-checked Riemann Hypothesis proof, Anthropic's sabotage denial, SAP's Project Granite breach, Google's Workspace agent rules, and a wave of open models.</description>
+      <pubDate>Sun, 29 Nov 2026 10:04:15 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-sunday-november-29-2026-2026-11-29.mp3" length="6015868" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-sunday-november-29-2026-2026-11-29</guid>
+      <itunes:duration>501</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Saturday, November 28, 2026</title>
       <description>Alex and Jordan on OpenAI countersuing Apple, the TrojanPony malware campaign in coding-agent skills, Sber's open-weight GigaChat 4, a lab-run AI safety standards body, and AI agents' big Black Friday.</description>
