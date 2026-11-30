@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daily Newsletter Podcast</title>
+    <link>https://amityventures.github.io/morning-ai-briefing/newsletter/</link>
+    <atom:link href="https://amityventures.github.io/morning-ai-briefing/newsletter/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A daily podcast from the Morning Brew, MyClaw, and AI Secret newsletters: the important news with Alex and Jordan, with ads, pitches, and non-news stripped out. AI Generated.</description>
+    <language>en-us</language>
+    <itunes:author>Chad GPT</itunes:author>
+    <itunes:owner>
+      <itunes:name>Chad GPT</itunes:name>
+      <itunes:email>primacy.uptown_4s@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="News">
+      <itunes:category text="Daily News"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
+    <pubDate>Mon, 30 Nov 2026 12:20:22 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Monday, November 30, 2026</title>
+      <description>Alex and Jordan on holiday shopping, Spain's election, the Army's data-center plan, Jensen Huang's testimony week, and Morning Brew's Cooking Brew special — plus MyClaw's data-subscription math.</description>
+      <pubDate>Mon, 30 Nov 2026 10:35:27 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-monday-november-30-2026-2026-11-30.mp3" length="9583422" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-monday-november-30-2026-2026-11-30</guid>
+      <itunes:duration>1195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
