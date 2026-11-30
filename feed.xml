@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Sun, 29 Nov 2026 10:10:32 +0000</pubDate>
+    <pubDate>Mon, 30 Nov 2026 10:12:38 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Monday, November 30, 2026</title>
+      <description>Alex and Jordan cover DeepMind's Gemini Robotics 1.5, Anthropic's Siren sandbox-escape study, OpenAI's call for a shared perplexity metric, DeepMind on recursive self-improvement, and EngineAI's humanoid models.</description>
+      <pubDate>Mon, 30 Nov 2026 10:04:10 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-monday-november-30-2026-2026-11-30.mp3" length="6394225" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-monday-november-30-2026-2026-11-30</guid>
+      <itunes:duration>532</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Sunday, November 29, 2026</title>
       <description>Alex and Jordan on the machine-checked Riemann Hypothesis proof, Anthropic's sabotage denial, SAP's Project Granite breach, Google's Workspace agent rules, and a wave of open models.</description>
