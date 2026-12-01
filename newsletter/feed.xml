@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Mon, 30 Nov 2026 12:20:22 +0000</pubDate>
+    <pubDate>Tue, 01 Dec 2026 10:45:18 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Tuesday, December 1, 2026</title>
+      <description>Alex and Jordan on Jensen Huang testifying before Congress, Anthropic delaying its next model while facing sabotage accusations, the unproven RSA break rumor, Black Friday's AI shopping agents, and agents at work from salt orders to planet hunting.</description>
+      <pubDate>Tue, 01 Dec 2026 10:36:56 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-tuesday-december-1-2026-2026-12-01.mp3" length="11133822" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-tuesday-december-1-2026-2026-12-01</guid>
+      <itunes:duration>1389</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Monday, November 30, 2026</title>
       <description>Alex and Jordan on holiday shopping, Spain's election, the Army's data-center plan, Jensen Huang's testimony week, and Morning Brew's Cooking Brew special — plus MyClaw's data-subscription math.</description>
