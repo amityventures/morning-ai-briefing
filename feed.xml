@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Mon, 30 Nov 2026 10:12:38 +0000</pubDate>
+    <pubDate>Tue, 01 Dec 2026 10:08:55 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Tuesday, December 1, 2026</title>
+      <description>Alex and Jordan on Anthropic's six-week model delay and Amodei's call for speed limits, Jensen Huang's week on Capitol Hill, Amazon's agent-native office apps, and the day's open-model releases.</description>
+      <pubDate>Tue, 01 Dec 2026 10:03:41 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-tuesday-december-1-2026-2026-12-01.mp3" length="6862235" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-tuesday-december-1-2026-2026-12-01</guid>
+      <itunes:duration>571</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Monday, November 30, 2026</title>
       <description>Alex and Jordan cover DeepMind's Gemini Robotics 1.5, Anthropic's Siren sandbox-escape study, OpenAI's call for a shared perplexity metric, DeepMind on recursive self-improvement, and EngineAI's humanoid models.</description>
