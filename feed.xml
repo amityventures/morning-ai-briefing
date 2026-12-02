@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Tue, 01 Dec 2026 12:10:37 +0000</pubDate>
+    <pubDate>Wed, 02 Dec 2026 10:07:33 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Wednesday, December 2, 2026</title>
+      <description>Alex and Jordan on Amazon's open-weight Ergo, Nvidia's orbital AI data centers with SpaceX, Google's CellGemma for cancer research, Apple's expanded OpenAI lawsuit, and the EU AI Act marking deadline.</description>
+      <pubDate>Wed, 02 Dec 2026 10:01:00 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-wednesday-december-2-2026-2026-12-02.mp3" length="6278241" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-wednesday-december-2-2026-2026-12-02</guid>
+      <itunes:duration>523</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Tuesday, December 1, 2026</title>
       <description>Alex and Jordan on Anthropic's six-week model delay and Amodei's call for speed limits, Jensen Huang's week on Capitol Hill, Amazon's agent-native office apps, and the day's open-model releases.</description>
