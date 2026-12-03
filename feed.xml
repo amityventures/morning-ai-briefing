@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Wed, 02 Dec 2026 10:07:33 +0000</pubDate>
+    <pubDate>Thu, 03 Dec 2026 10:10:54 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Thursday, December 3, 2026</title>
+      <description>Alex and Jordan on Google's faster Gemini 4 Live voice models, OpenAI's 5 billion cash burn, Jensen Huang's Senate hearing, Dots coming to ChatGPT Plus, and Claude catching bugs traditional testing missed.</description>
+      <pubDate>Thu, 03 Dec 2026 10:01:24 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-thursday-december-3-2026-2026-12-03.mp3" length="6357549" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-thursday-december-3-2026-2026-12-03</guid>
+      <itunes:duration>529</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Wednesday, December 2, 2026</title>
       <description>Alex and Jordan on Amazon's open-weight Ergo, Nvidia's orbital AI data centers with SpaceX, Google's CellGemma for cancer research, Apple's expanded OpenAI lawsuit, and the EU AI Act marking deadline.</description>
