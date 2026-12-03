@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Wed, 02 Dec 2026 10:34:13 +0000</pubDate>
+    <pubDate>Thu, 03 Dec 2026 10:42:15 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Thursday, December 3, 2026</title>
+      <description>Alex and Jordan on Warren Buffett's death at 96, Jensen Huang's Washington week, the BAAJA permitting bill, AI labs promising to slow down again, Nvidia's GPUs in orbit, Meta's 99 Muse Charm, and agents at work across the economy.</description>
+      <pubDate>Thu, 03 Dec 2026 10:31:16 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-thursday-december-3-2026-2026-12-03.mp3" length="15819582" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-thursday-december-3-2026-2026-12-03</guid>
+      <itunes:duration>1975</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Wednesday, December 2, 2026</title>
       <description>Alex and Jordan on MyClaw 3.0 passing 1.1 million users, AI agents shopping on Black Friday, booking bots versus London restaurants, agent swarm attacks on Ghana's banks, Google's new agent gateways, and agents at work from the UAE to the Bundesliga.</description>
