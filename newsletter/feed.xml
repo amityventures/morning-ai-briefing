@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Thu, 03 Dec 2026 10:42:15 +0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 10:39:44 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Friday, December 4, 2026</title>
+      <description>Alex and Jordan on Jensen Huang's Senate grilling, the encryption warning from eight tech giants, Tesla and SpaceX merger talks, Hershey buying Built, California suing Kalshi, ServiceNow's 9,500 avoided hires, OpenAI's SpaceX deal, Meta's AI labeling rules, the Character.AI bankruptcy sale, and hackers with a waitlist.</description>
+      <pubDate>Fri, 04 Dec 2026 10:30:59 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-friday-december-4-2026-2026-12-04.mp3" length="14022462" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-friday-december-4-2026-2026-12-04</guid>
+      <itunes:duration>1400</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Thursday, December 3, 2026</title>
       <description>Alex and Jordan on Warren Buffett's death at 96, Jensen Huang's Washington week, the BAAJA permitting bill, AI labs promising to slow down again, Nvidia's GPUs in orbit, Meta's 99 Muse Charm, and agents at work across the economy.</description>
