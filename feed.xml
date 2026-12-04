@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Thu, 03 Dec 2026 10:10:54 +0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 10:12:12 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Friday, December 4, 2026</title>
+      <description>Alex and Jordan on the post-quantum encryption pact, MiniMax M4 on Huawei chips, DeepSeek rethinking open source, Mistral's crash-simulation model, and Google's MedGemma 2.</description>
+      <pubDate>Fri, 04 Dec 2026 10:03:07 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-friday-december-4-2026-2026-12-04.mp3" length="6845621" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-friday-december-4-2026-2026-12-04</guid>
+      <itunes:duration>570</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Thursday, December 3, 2026</title>
       <description>Alex and Jordan on Google's faster Gemini 4 Live voice models, OpenAI's 5 billion cash burn, Jensen Huang's Senate hearing, Dots coming to ChatGPT Plus, and Claude catching bugs traditional testing missed.</description>
