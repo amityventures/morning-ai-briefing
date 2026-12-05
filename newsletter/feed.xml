@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Fri, 04 Dec 2026 10:39:44 +0000</pubDate>
+    <pubDate>Sat, 05 Dec 2026 10:41:48 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Saturday, December 5, 2026</title>
+      <description>Alex and Jordan on the surprise November jobs loss, Nvidia's delayed filing, 23-hour stock trading, agents running banks, a 737,793-card breach, and AI Secret's essay on what happens after AGI.</description>
+      <pubDate>Sat, 05 Dec 2026 10:31:36 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-saturday-december-5-2026-2026-12-05.mp3" length="15618462" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-saturday-december-5-2026-2026-12-05</guid>
+      <itunes:duration>1559</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Friday, December 4, 2026</title>
       <description>Alex and Jordan on Jensen Huang's Senate grilling, the encryption warning from eight tech giants, Tesla and SpaceX merger talks, Hershey buying Built, California suing Kalshi, ServiceNow's 9,500 avoided hires, OpenAI's SpaceX deal, Meta's AI labeling rules, the Character.AI bankruptcy sale, and hackers with a waitlist.</description>
