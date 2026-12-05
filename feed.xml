@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Fri, 04 Dec 2026 10:12:12 +0000</pubDate>
+    <pubDate>Sat, 05 Dec 2026 10:08:26 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Saturday, December 5, 2026</title>
+      <description>Alex and Jordan on Cognition's $3B raise at a $78B valuation, Alibaba's first Qwen 4 model, Anthropic's pushback on OpenAI's loss-based pacing, Europe's first fully open model, and AI principles at Buckingham Palace.</description>
+      <pubDate>Sat, 05 Dec 2026 10:02:35 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-saturday-december-5-2026-2026-12-05.mp3" length="6529330" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-saturday-december-5-2026-2026-12-05</guid>
+      <itunes:duration>544</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Friday, December 4, 2026</title>
       <description>Alex and Jordan on the post-quantum encryption pact, MiniMax M4 on Huawei chips, DeepSeek rethinking open source, Mistral's crash-simulation model, and Google's MedGemma 2.</description>
