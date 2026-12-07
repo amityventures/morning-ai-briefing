@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Sat, 05 Dec 2026 10:41:48 +0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 10:53:20 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Monday, December 7, 2026</title>
+      <description>Alex and Jordan on Nvidia's delayed filing, Schumer stepping aside, Israel's emergency government push, the UK's AI diplomacy, Drake's record Fortnite concert, the Fed's final meeting of the year, and the Holiday Brew: a trillion dollars in shopping, Santa schools, and Florida flights.</description>
+      <pubDate>Mon, 07 Dec 2026 10:29:27 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-monday-december-7-2026-2026-12-07.mp3" length="15486030" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-monday-december-7-2026-2026-12-07</guid>
+      <itunes:duration>1104</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Saturday, December 5, 2026</title>
       <description>Alex and Jordan on the surprise November jobs loss, Nvidia's delayed filing, 23-hour stock trading, agents running banks, a 737,793-card breach, and AI Secret's essay on what happens after AGI.</description>
