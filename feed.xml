@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Sun, 06 Dec 2026 10:06:02 +0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 10:09:38 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Monday, December 7, 2026</title>
+      <description>Alex and Jordan on Microsoft's in-house MAI models, AWS Trainium3SR and Greenlight, an AI claim on the 4D Poincaré conjecture, Databricks' 32B raise talks, and Mistral Vibe.</description>
+      <pubDate>Mon, 07 Dec 2026 10:01:35 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-monday-december-7-2026-2026-12-07.mp3" length="7702960" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-monday-december-7-2026-2026-12-07</guid>
+      <itunes:duration>641</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Sunday, December 6, 2026</title>
       <description>Alex and Jordan on the OpenAI and Anthropic joint cryptography warning, TSMC's extra 00 billion in Arizona, Nvidia's delayed filing, Google's offline medical model, and Tencent's math breakthrough.</description>
