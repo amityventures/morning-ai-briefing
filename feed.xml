@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Mon, 07 Dec 2026 10:09:38 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 10:11:21 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Tuesday, December 8, 2026</title>
+      <description>Alex and Jordan on Nvidia's award-winning Nemotron-Cascade, OpenAI's GPT-6.1 Terra, Meta's Muse EU launch, Anthropic's agent playbook, and Ant's open-weight Ling-3.2-flash.</description>
+      <pubDate>Tue, 08 Dec 2026 10:01:39 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-tuesday-december-8-2026-2026-12-08.mp3" length="6759730" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-tuesday-december-8-2026-2026-12-08</guid>
+      <itunes:duration>563</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Monday, December 7, 2026</title>
       <description>Alex and Jordan on Microsoft's in-house MAI models, AWS Trainium3SR and Greenlight, an AI claim on the 4D Poincaré conjecture, Databricks' 32B raise talks, and Mistral Vibe.</description>
