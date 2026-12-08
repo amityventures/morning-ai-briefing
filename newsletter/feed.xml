@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Mon, 07 Dec 2026 10:53:20 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 10:45:34 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Tuesday, December 8, 2026</title>
+      <description>Alex and Jordan on the SpaceX-Tesla merger falling apart, the NYT buying Letterboxd, weddings at Stonehenge, a startup reading brainwaves, China distilling Gemini, Grok queuing for compute, McKinsey's AI recaps, and a record round of AI-cited job cuts.</description>
+      <pubDate>Tue, 08 Dec 2026 10:30:10 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-tuesday-december-8-2026-2026-12-08.mp3" length="16601118" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-tuesday-december-8-2026-2026-12-08</guid>
+      <itunes:duration>1381</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Monday, December 7, 2026</title>
       <description>Alex and Jordan on Nvidia's delayed filing, Schumer stepping aside, Israel's emergency government push, the UK's AI diplomacy, Drake's record Fortnite concert, the Fed's final meeting of the year, and the Holiday Brew: a trillion dollars in shopping, Santa schools, and Florida flights.</description>
