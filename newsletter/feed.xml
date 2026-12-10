@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Wed, 09 Dec 2026 10:33:15 +0000</pubDate>
+    <pubDate>Thu, 10 Dec 2026 10:50:07 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Thursday, December 10, 2026</title>
+      <description>Alex and Jordan cover the Fed rate hike, the Nvidia-Megaspeed chip scandal, the New York Times Grok lawsuit, and agent savings claims from Morning Brew, MyClaw, and AI Secret.</description>
+      <pubDate>Thu, 10 Dec 2026 10:28:56 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-thursday-december-10-2026-2026-12-10.mp3" length="13500798" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-thursday-december-10-2026-2026-12-10</guid>
+      <itunes:duration>1685</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Wednesday, December 9, 2026</title>
       <description>Alex and Jordan on MyClaw's December 8 issue: Intuit's agent-driven engineering, Delta's kill switch, California's probe of banks' agent clauses, a thousand agents at US European Command, Zocdoc bookings, Netflix's two right answers, and the week's agent attacks and warnings.</description>
