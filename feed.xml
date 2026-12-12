@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Fri, 11 Dec 2026 10:08:10 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 10:07:16 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Saturday, December 12, 2026</title>
+      <description>Alex and Jordan cover GPT-6.3 Astra's day-long persistent mode, California's emergency AI shutoff order, Anthropic's acceleration paper, Nvidia's chip-rental shift, and Meta's PSIVal agent benchmark.</description>
+      <pubDate>Sat, 12 Dec 2026 10:01:07 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-saturday-december-12-2026-2026-12-12.mp3" length="8460929" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-saturday-december-12-2026-2026-12-12</guid>
+      <itunes:duration>705</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Friday, December 11, 2026</title>
       <description>Alex and Jordan cover Anthropic raising its own risk grades and delaying its next frontier training run, Claude Duet opening to subscribers, AlphaFold Kinome, DeepSeek's reported Shanghai IPO plans, and OpenAI's model shutdowns.</description>
