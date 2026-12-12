@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Fri, 11 Dec 2026 10:34:28 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 10:48:54 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Saturday, December 12, 2026</title>
+      <description>Alex and Jordan cover Morning Brew, MyClaw, and AI Secret: inflation and markets, Israel's new government, the hemp ban, A I agents at scale, Dario Amodei, New York City versus Amazon deliveries, and Netflix's World Cup deal.</description>
+      <pubDate>Sat, 12 Dec 2026 10:30:03 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-saturday-december-12-2026-2026-12-12.mp3" length="16400622" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-saturday-december-12-2026-2026-12-12</guid>
+      <itunes:duration>1638</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Friday, December 11, 2026</title>
       <description>Alex and Jordan cover Anthropic's paused Monarch campus, Jensen Huang's one-dollar pay, OpenAI's resource numbers, Chinese models topping agent usage, and MyClaw's agents at work from KPMG and Shopify to banks demanding agent liability.</description>
