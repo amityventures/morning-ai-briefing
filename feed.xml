@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Sat, 12 Dec 2026 10:07:16 +0000</pubDate>
+    <pubDate>Sun, 13 Dec 2026 10:10:58 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Sunday, December 13, 2026</title>
+      <description>Alex and Jordan cover OpenAI's claimed math proofs, California's compute-cap bill, Vance's worker-ownership push, Anthropic joining the Nasdaq-100, and DeepMind's grid congestion models.</description>
+      <pubDate>Sun, 13 Dec 2026 10:02:30 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-sunday-december-13-2026-2026-12-13.mp3" length="8457481" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-sunday-december-13-2026-2026-12-13</guid>
+      <itunes:duration>704</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Saturday, December 12, 2026</title>
       <description>Alex and Jordan cover GPT-6.3 Astra's day-long persistent mode, California's emergency AI shutoff order, Anthropic's acceleration paper, Nvidia's chip-rental shift, and Meta's PSIVal agent benchmark.</description>
