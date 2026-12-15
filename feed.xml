@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Mon, 14 Dec 2026 10:07:50 +0000</pubDate>
+    <pubDate>Tue, 15 Dec 2026 10:09:03 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Tuesday, December 15, 2026</title>
+      <description>Alex and Jordan cover Google's free Gemini agent, OpenAI's Skydive Mac control, Anthropic's Auto model router, DeepSeek's open-weight agent update, and a bipartisan Senate bill to let Commerce block model releases.</description>
+      <pubDate>Tue, 15 Dec 2026 10:01:49 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-tuesday-december-15-2026-2026-12-15.mp3" length="8092346" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-tuesday-december-15-2026-2026-12-15</guid>
+      <itunes:duration>674</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Monday, December 14, 2026</title>
       <description>Alex and Jordan cover OpenAI missing its November revenue targets, Microsoft asking Congress for an AI safety law with power to halt dangerous releases, the White House cyber defense memo, what 490,000 Claude users told Anthropic, and Wikimedia hardware costs tripling.</description>
