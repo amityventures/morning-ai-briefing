@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Sun, 13 Dec 2026 10:10:58 +0000</pubDate>
+    <pubDate>Mon, 14 Dec 2026 10:07:50 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Monday, December 14, 2026</title>
+      <description>Alex and Jordan cover OpenAI missing its November revenue targets, Microsoft asking Congress for an AI safety law with power to halt dangerous releases, the White House cyber defense memo, what 490,000 Claude users told Anthropic, and Wikimedia hardware costs tripling.</description>
+      <pubDate>Mon, 14 Dec 2026 10:01:43 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-monday-december-14-2026-2026-12-14.mp3" length="7502339" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-monday-december-14-2026-2026-12-14</guid>
+      <itunes:duration>625</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Sunday, December 13, 2026</title>
       <description>Alex and Jordan cover OpenAI's claimed math proofs, California's compute-cap bill, Vance's worker-ownership push, Anthropic joining the Nasdaq-100, and DeepMind's grid congestion models.</description>
