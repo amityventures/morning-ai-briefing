@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Mon, 14 Dec 2026 10:40:43 +0000</pubDate>
+    <pubDate>Tue, 15 Dec 2026 10:45:55 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Tuesday, December 15, 2026</title>
+      <description>Alex and Jordan cover Morning Brew, AI Secret, and MyClaw: chip restrictions and ASML, Lisa Cook, car-wash tax write-offs, AI ROI nerves, Mercor, GPT-6.3 Astra, Texas data centers, AI gospel songs, Goldman junior hiring, and AI agents at work.</description>
+      <pubDate>Tue, 15 Dec 2026 10:29:59 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-tuesday-december-15-2026-2026-12-15.mp3" length="14216420" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-tuesday-december-15-2026-2026-12-15</guid>
+      <itunes:duration>1419</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Monday, December 14, 2026</title>
       <description>Alex and Jordan cover two Morning Brew issues for December 14, 2026: the G20 in Miami, the Lisa Cook hearing, California AI layoff disclosure, Zillow home trends, golden kiwis, and Sunday's gift-giving trends.</description>
