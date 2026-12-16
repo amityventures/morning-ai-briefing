@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Tue, 15 Dec 2026 10:45:55 +0000</pubDate>
+    <pubDate>Wed, 16 Dec 2026 10:35:02 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Wednesday, December 16, 2026</title>
+      <description>Alex and Jordan cover MyClaw and AI Secret: Meta cuts rival agents off WhatsApp, Google Antigravity wears out SSDs, OpenAI Skydive, South Korea AI for All, an AI attack on government servers, the PostHog breach, and agents in banking, retail, law, and health.</description>
+      <pubDate>Wed, 16 Dec 2026 10:29:28 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-wednesday-december-16-2026-2026-12-16.mp3" length="15546980" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-wednesday-december-16-2026-2026-12-16</guid>
+      <itunes:duration>970</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Tuesday, December 15, 2026</title>
       <description>Alex and Jordan cover Morning Brew, AI Secret, and MyClaw: chip restrictions and ASML, Lisa Cook, car-wash tax write-offs, AI ROI nerves, Mercor, GPT-6.3 Astra, Texas data centers, AI gospel songs, Goldman junior hiring, and AI agents at work.</description>
