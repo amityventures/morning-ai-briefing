@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Tue, 15 Dec 2026 10:09:03 +0000</pubDate>
+    <pubDate>Wed, 16 Dec 2026 10:08:10 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Wednesday, December 16, 2026</title>
+      <description>Alex and Jordan cover OpenAI's pitch for a federal AI regulator, Anthropic's 43,000 internal agents, new decision models from Google and NVIDIA, an adaptive GPT-6 Cyber exploit, a disrupted Russian recruitment operation, and NVIDIA's reported China chip pause.</description>
+      <pubDate>Wed, 16 Dec 2026 10:01:42 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-wednesday-december-16-2026-2026-12-16.mp3" length="9081029" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-wednesday-december-16-2026-2026-12-16</guid>
+      <itunes:duration>756</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Tuesday, December 15, 2026</title>
       <description>Alex and Jordan cover Google's free Gemini agent, OpenAI's Skydive Mac control, Anthropic's Auto model router, DeepSeek's open-weight agent update, and a bipartisan Senate bill to let Commerce block model releases.</description>
