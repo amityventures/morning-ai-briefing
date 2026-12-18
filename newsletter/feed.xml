@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Thu, 17 Dec 2026 10:50:26 +0000</pubDate>
+    <pubDate>Fri, 18 Dec 2026 10:47:53 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Friday, December 18, 2026</title>
+      <description>Alex and Jordan cover Morning Brew, MyClaw, and AI Secret: Lutnick's Senate grilling over Nvidia and Megaspeed, Congress overriding the Epstein files veto, Britain's plan to abolish the House of Lords, OpenAI Astra's privacy tricks, Claude's self-made bureaucracy, Google's school AI off switch, Meta rationing tokens, and IBM handing tax prep to agents.</description>
+      <pubDate>Fri, 18 Dec 2026 10:31:00 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-friday-december-18-2026-2026-12-18.mp3" length="14442740" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-friday-december-18-2026-2026-12-18</guid>
+      <itunes:duration>1442</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Thursday, December 17, 2026</title>
       <description>Alex and Jordan cover Morning Brew, MyClaw, and AI Secret: the frozen housing market, four states suing AI companies, Google's billion-dollar FTC settlement, the Pentagon's fifty-billion-dollar AI ask, agents straining Wikipedia, Cloudflare's CPU deal, driverless IKEA trucks, and the viral MultiPail bucket.</description>
