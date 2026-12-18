@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Thu, 17 Dec 2026 10:30:09 +0000</pubDate>
+    <pubDate>Fri, 18 Dec 2026 10:08:13 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Friday, December 18, 2026</title>
+      <description>Alex and Jordan cover Mistral's open-weight Mistral 5 models, Anthropic paying labs to test Claude's biology conjectures, Thinking Machines' real-time Inkling Interaction, Physical Intelligence's pi1 robot model, Meta's cheap Muse media and voice models, and HSBC blocking AI agents from customer accounts. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
+      <pubDate>Fri, 18 Dec 2026 10:02:04 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-friday-december-18-2026-2026-12-18.mp3" length="6778596" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-friday-december-18-2026-2026-12-18</guid>
+      <itunes:duration>564</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Thursday, December 17, 2026</title>
       <description>Alex and Jordan cover Google's gated Gemini Titanium cyber model, the four-state lawsuit against frontier AI labs, Google's billion-dollar FTC settlement over Gemini and children, full-duplex voice models, and Perplexity's open-weight Hydra 1 Flash. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
