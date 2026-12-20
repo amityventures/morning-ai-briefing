@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Sat, 19 Dec 2026 10:07:18 +0000</pubDate>
+    <pubDate>Sun, 20 Dec 2026 10:08:15 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Sunday, December 20, 2026</title>
+      <description>Alex and Jordan cover Anthropic's Claude Conjectures biology grants, the Rattle proof-checking language, OpenAI's claimed math proof, antitrust review for AI talent deals, HSBC barring outside agents from bank accounts, and Nvidia's Cascade-3 coding model. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
+      <pubDate>Sun, 20 Dec 2026 10:01:38 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-sunday-december-20-2026-2026-12-20.mp3" length="8063507" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-sunday-december-20-2026-2026-12-20</guid>
+      <itunes:duration>671</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Saturday, December 19, 2026</title>
       <description>Alex and Jordan cover Anthropic's pretraining safeguards, OpenAI's agent oversight survey, GPT-Live-1.2, Gemini Helium, Meta's open Glimmer model, and Huawei's chip plans. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
