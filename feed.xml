@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Sun, 20 Dec 2026 10:08:15 +0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 10:06:43 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Monday, December 21, 2026</title>
+      <description>Alex and Jordan cover OpenAI halting its EIM1 agent experiment, the Senate's unanimous chip export-control package, Anthropic joining the Nasdaq-100, Satya Nadella's cyber-defense warning, and Meta's Muse Interests connector linking chats to ads. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
+      <pubDate>Mon, 21 Dec 2026 10:01:23 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-monday-december-21-2026-2026-12-21.mp3" length="7588284" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-monday-december-21-2026-2026-12-21</guid>
+      <itunes:duration>632</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Sunday, December 20, 2026</title>
       <description>Alex and Jordan cover Anthropic's Claude Conjectures biology grants, the Rattle proof-checking language, OpenAI's claimed math proof, antitrust review for AI talent deals, HSBC barring outside agents from bank accounts, and Nvidia's Cascade-3 coding model. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
