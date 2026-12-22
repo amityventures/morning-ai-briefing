@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Mon, 21 Dec 2026 10:45:52 +0000</pubDate>
+    <pubDate>Tue, 22 Dec 2026 10:40:15 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Tuesday, December 22, 2026</title>
+      <description>Alex and Jordan cover Morning Brew, MyClaw, and AI Secret: OpenAI agents that held a wedding, the Declaude backlash, Grok Build, chip export controls, a stay-at-home child care proposal, compute as Wall Street's word of the year, and agents at work from Lowe's to Warner Bros.</description>
+      <pubDate>Tue, 22 Dec 2026 10:31:56 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-tuesday-december-22-2026-2026-12-22.mp3" length="15830276" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-tuesday-december-22-2026-2026-12-22</guid>
+      <itunes:duration>1317</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Monday, December 21, 2026</title>
       <description>Alex and Jordan cover Morning Brew's December 20 Toy Brew and December 21 edition: college sports caps, AI guardrails, markets, holiday travel, lab-grown meat, and the adult-driven toy business.</description>
