@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Mon, 21 Dec 2026 10:06:43 +0000</pubDate>
+    <pubDate>Tue, 22 Dec 2026 10:10:34 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Tuesday, December 22, 2026</title>
+      <description>Alex and Jordan cover Claude Opus 5.6 and Sonnet 5.6 with new safeguards, OpenAI's gated GPT-6.2 Cyber and GPT-Ada Voyager program, the House passing chip export controls, scrutiny of Nvidia's Hugging Face deal, Moonshot's Kimi K3.2 Flash, Anthropic's 14-day speed-limit pilot, and research favoring single agents over agent teams. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
+      <pubDate>Tue, 22 Dec 2026 10:03:50 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-tuesday-december-22-2026-2026-12-22.mp3" length="8798275" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-tuesday-december-22-2026-2026-12-22</guid>
+      <itunes:duration>733</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Monday, December 21, 2026</title>
       <description>Alex and Jordan cover OpenAI halting its EIM1 agent experiment, the Senate's unanimous chip export-control package, Anthropic joining the Nasdaq-100, Satya Nadella's cyber-defense warning, and Meta's Muse Interests connector linking chats to ads. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
