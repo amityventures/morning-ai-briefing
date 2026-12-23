@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Tue, 22 Dec 2026 10:10:34 +0000</pubDate>
+    <pubDate>Wed, 23 Dec 2026 10:08:30 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Wednesday, December 23, 2026</title>
+      <description>Alex and Jordan cover METR's simulated attacks on Anthropic's agent monitoring, agents doing half of Anthropic's R&amp;D, OpenAI's safety-case rule, Google's agent guard, Mistral Discovery, and Washington's AI regulation race. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
+      <pubDate>Wed, 23 Dec 2026 10:02:09 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-wednesday-december-23-2026-2026-12-23.mp3" length="8371017" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-wednesday-december-23-2026-2026-12-23</guid>
+      <itunes:duration>697</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Tuesday, December 22, 2026</title>
       <description>Alex and Jordan cover Claude Opus 5.6 and Sonnet 5.6 with new safeguards, OpenAI's gated GPT-6.2 Cyber and GPT-Ada Voyager program, the House passing chip export controls, scrutiny of Nvidia's Hugging Face deal, Moonshot's Kimi K3.2 Flash, Anthropic's 14-day speed-limit pilot, and research favoring single agents over agent teams. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
