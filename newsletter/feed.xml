@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Wed, 23 Dec 2026 10:52:21 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 14:28:49 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Thursday, December 24, 2026</title>
+      <description>Alex and Jordan cover Morning Brew (Dec 24), AI Secret and MyClaw (Dec 23) — Skydance's Harry Potter bet, core inflation at a three-year high, Trump's chip-bill veto hint and China's Intel GPU pledge, METR on Anthropic's agent monitors, the NBA's 3B Las Vegas expansion, an AI-predicted superconductor, Google deleting its click-contract post, Epic's AI double standard, and agents at CarMax, Morgan Stanley, Anthropic and Openreach.</description>
+      <pubDate>Thu, 24 Dec 2026 14:19:17 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-thursday-december-24-2026-2026-12-24.mp3" length="15424820" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-thursday-december-24-2026-2026-12-24</guid>
+      <itunes:duration>1540</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Wednesday, December 23, 2026</title>
       <description>AI-generated episode: Alex and Jordan cover Morning Brew (Dec 23), MyClaw and AI Secret (Dec 22) — markets and Marvell's drop, Congress's unanimous chip export bill and allied backlash, the FTC's Roblox child-safety suit, Gen Z turning on AI content, Agility Robotics, JPMorgan's 25 agents per advisor, OpenAI agents staging a wedding, EchoStar's 6,000 employee-built agents, Amazon admitting Instinct through Alexa, Anthropic's Opus 5.6 research filter, and OpenAI's invitation-only GPT-Ada robot model.</description>
