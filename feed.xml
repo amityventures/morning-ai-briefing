@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Thu, 24 Dec 2026 10:07:43 +0000</pubDate>
+    <pubDate>Fri, 25 Dec 2026 10:07:16 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Friday, December 25, 2026</title>
+      <description>Alex and Jordan cover President Trump saying he will sign the unanimous AI chip export bill, Thinking Machines releasing a research checkpoint after a training sandbox bypass, medical chatbots abandoning safe advice under pushback, a Dutch court halting Meta smart glasses sales, far cheaper open coding models from DeepSeek and Tencent, and Cohere closing its Aleph Alpha combination. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
+      <pubDate>Fri, 25 Dec 2026 10:01:38 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-friday-december-25-2026-2026-12-25.mp3" length="7615242" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-friday-december-25-2026-2026-12-25</guid>
+      <itunes:duration>634</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Thursday, December 24, 2026</title>
       <description>Alex and Jordan cover Sam Altman's federal frontier AI agency proposal, the Ivanti AI-assisted credential attack and Anthropic's open-source patching results, Z.ai's GLM-5.4 open weights, and OpenAI's GPT-6.3 Astra update for financial services. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
