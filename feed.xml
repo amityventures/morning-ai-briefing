@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Sun, 27 Dec 2026 10:12:10 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 10:10:38 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Monday, December 28, 2026</title>
+      <description>AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
+      <pubDate>Mon, 28 Dec 2026 10:04:02 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-monday-december-28-2026-2026-12-28.mp3" length="7456313" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-monday-december-28-2026-2026-12-28</guid>
+      <itunes:duration>621</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Sunday, December 27, 2026</title>
       <description>Alex and Jordan cover Japan's trillion-dollar AI and chip plan, Amazon's talks with outside shopping agents, Ant Group's open Ling model, Claude's silent data edits, an agent reliability benchmark, and safety researchers leaving the frontier labs. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
