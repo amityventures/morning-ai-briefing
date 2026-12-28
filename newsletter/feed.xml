@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Sat, 26 Dec 2026 10:33:51 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 10:39:22 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Monday, December 28, 2026</title>
+      <description>Alex and Jordan cover Morning Brew's December 27 predictions review and December 28 list of lists, plus breaking news of a US strike in Havana. Generated with AI from Chad's unread newsletters.</description>
+      <pubDate>Mon, 28 Dec 2026 10:31:45 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-monday-december-28-2026-2026-12-28.mp3" length="14445284" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-monday-december-28-2026-2026-12-28</guid>
+      <itunes:duration>1202</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Saturday, December 26, 2026</title>
       <description>Alex and Jordan cover Morning Brew's Golden Mug Awards for 2026: Jensen Huang as business story of the year, the Knicks in Five chant, the loss of a world without rogue AI, and lettuce as flop of the year. AI-generated briefing from the day's unread newsletters, with advertising removed.</description>
