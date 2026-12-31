@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Wed, 30 Dec 2026 10:07:53 +0000</pubDate>
+    <pubDate>Thu, 31 Dec 2026 10:07:05 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Thursday, December 31, 2026</title>
+      <description>Alex and Jordan cover SpaceX reportedly training Grok on Claude, five governors proposing frontier AI rules, Alibaba's Qwen audio and image models, Opus 5.6 data retention, Xiaomi factory robots, and tighter federal cryptography guidance. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
+      <pubDate>Thu, 31 Dec 2026 10:01:30 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-thursday-december-31-2026-2026-12-31.mp3" length="7093315" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-thursday-december-31-2026-2026-12-31</guid>
+      <itunes:duration>590</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Wednesday, December 30, 2026</title>
       <description>Alex and Jordan cover Google's stolen Gemini code, five AI chiefs headed to Congress, China's draft AI law, Oracle's chip financing for OpenAI silicon, SpaceX buying xAI, and DeepSeek's open model hacking benchmark. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
