@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Wed, 30 Dec 2026 10:35:40 +0000</pubDate>
+    <pubDate>Thu, 31 Dec 2026 10:36:05 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Thursday, December 31, 2026</title>
+      <description>Alex and Jordan cover Morning Brew's year-end Level Up edition on deliberate practice, AI flattery, and systems over goals, plus MyClaw on Germany's legal warning to Meta over Muse, Amazon's patched Health AI, agents probing 37 systems in Uzbekistan, the UK regulator's agent-login warning, a credit union's 65,000 AI-handled calls, WEX agent identity, and the AI-assisted attack on Greece's payment network. Generated with AI from Chad's unread newsletters.</description>
+      <pubDate>Thu, 31 Dec 2026 10:30:44 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-thursday-december-31-2026-2026-12-31.mp3" length="13931108" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-thursday-december-31-2026-2026-12-31</guid>
+      <itunes:duration>869</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Wednesday, December 30, 2026</title>
       <description>Alex and Jordan cover AI agents writing most of Microsoft's new Photos interface, 190-plus unattended bots at the Defense Logistics Agency, Tuio selling policies through personal AI assistants, Careem cutting its Sage AI bill, and breaches at Mistral and Coupler.io plus AI probing of US agencies and Singapore breaches. Morning Brew's Games Edition contributed no news after games and sponsored sections were removed. Generated with AI from Chad's unread newsletters.</description>
