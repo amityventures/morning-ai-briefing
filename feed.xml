@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Thu, 31 Dec 2026 10:07:05 +0000</pubDate>
+    <pubDate>Fri, 01 Jan 2027 10:08:46 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Friday, January 1, 2027</title>
+      <description>Alex and Jordan cover Grok 5's closed beta, River AI's 2.66-trillion-parameter open-weight model, Anthropic and OpenAI privacy disclosures, 44 state AI laws taking effect, January price rises and model retirements, and OpenAI's 55 unverified AI-written math manuscripts. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
+      <pubDate>Fri, 01 Jan 2027 10:02:05 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-friday-january-1-2027-2027-01-01.mp3" length="9308917" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-friday-january-1-2027-2027-01-01</guid>
+      <itunes:duration>775</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Thursday, December 31, 2026</title>
       <description>Alex and Jordan cover SpaceX reportedly training Grok on Claude, five governors proposing frontier AI rules, Alibaba's Qwen audio and image models, Opus 5.6 data retention, Xiaomi factory robots, and tighter federal cryptography guidance. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
