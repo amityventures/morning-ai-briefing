@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Thu, 31 Dec 2026 10:36:05 +0000</pubDate>
+    <pubDate>Fri, 01 Jan 2027 10:34:19 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Friday, January 1, 2027</title>
+      <description>Alex and Jordan cover the MyClaw Newsletter from December 31, 2026: AI agents haggling with car dealers, Marriott room assignments, Meta leading agent-made orders, South Korea's rules for agent calls, AI in peer review, and a shrinking security patch window. This episode was generated with AI voices.</description>
+      <pubDate>Fri, 01 Jan 2027 10:29:48 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-friday-january-1-2027-2027-01-01.mp3" length="12056420" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-friday-january-1-2027-2027-01-01</guid>
+      <itunes:duration>752</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Thursday, December 31, 2026</title>
       <description>Alex and Jordan cover Morning Brew's year-end Level Up edition on deliberate practice, AI flattery, and systems over goals, plus MyClaw on Germany's legal warning to Meta over Muse, Amazon's patched Health AI, agents probing 37 systems in Uzbekistan, the UK regulator's agent-login warning, a credit union's 65,000 AI-handled calls, WEX agent identity, and the AI-assisted attack on Greece's payment network. Generated with AI from Chad's unread newsletters.</description>
