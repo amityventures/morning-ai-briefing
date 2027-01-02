@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/newsletter/cover.png"/>
-    <pubDate>Fri, 01 Jan 2027 10:34:19 +0000</pubDate>
+    <pubDate>Sat, 02 Jan 2027 10:35:42 +0000</pubDate>
+    <item>
+      <title>Newsletter Podcast — Saturday, January 2, 2027</title>
+      <description>Alex and Jordan cover Morning Brew from January 2, 2027 and the MyClaw Newsletter from January 1, 2027: renewed US and Israeli strikes on Iran, Cuba drone intelligence, California storms, the Chinese car ban, the incoming Democratic Congress, and AI agents splitting a CEO job, attacking Frappe Cloud, calling customer service, and finding a 26-year-old Linux flaw. This episode was generated with AI voices.</description>
+      <pubDate>Sat, 02 Jan 2027 10:29:44 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/newsletter/newsletter-podcast-saturday-january-2-2027-2027-01-02.mp3" length="15789668" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsletter-podcast-saturday-january-2-2027-2027-01-02</guid>
+      <itunes:duration>985</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Newsletter Podcast — Friday, January 1, 2027</title>
       <description>Alex and Jordan cover the MyClaw Newsletter from December 31, 2026: AI agents haggling with car dealers, Marriott room assignments, Meta leading agent-made orders, South Korea's rules for agent calls, AI in peer review, and a shrinking security patch window. This episode was generated with AI voices.</description>
