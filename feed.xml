@@ -17,7 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://amityventures.github.io/morning-ai-briefing/cover.png"/>
-    <pubDate>Fri, 01 Jan 2027 10:08:46 +0000</pubDate>
+    <pubDate>Sat, 02 Jan 2027 10:08:56 +0000</pubDate>
+    <item>
+      <title>Morning AI Briefing — Saturday, January 2, 2027</title>
+      <description>Alex and Jordan cover ProjectDiscovery's own AI red-team agents breaching its supply chain, the Plaud recordings breach, Ohio and New Mexico pushing back on data centers, Arcee's Neo open models, the unsigned US chip law and China's draft AI law, and a brain implant learning imagined speech. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
+      <pubDate>Sat, 02 Jan 2027 10:02:22 +0000</pubDate>
+      <enclosure url="https://amityventures.github.io/morning-ai-briefing/morning-ai-briefing-saturday-january-2-2027-2027-01-02.mp3" length="8526184" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-briefing-saturday-january-2-2027-2027-01-02</guid>
+      <itunes:duration>710</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning AI Briefing — Friday, January 1, 2027</title>
       <description>Alex and Jordan cover Grok 5's closed beta, River AI's 2.66-trillion-parameter open-weight model, Anthropic and OpenAI privacy disclosures, 44 state AI laws taking effect, January price rises and model retirements, and OpenAI's 55 unverified AI-written math manuscripts. AI-generated: this episode's hosts and voices are synthetic, produced with AI.</description>
